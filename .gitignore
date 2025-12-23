@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Node/Next
+node_modules/
+.next/
+dist/
+build/
+
+# Env files
+.env
+.env.*
+
+# Local data/artifacts
+uploads/
+chroma/
+storage/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
